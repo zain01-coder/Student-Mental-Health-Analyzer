@@ -1,0 +1,27 @@
+# Virtualenvs
+env/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# NOTE: Mental_Health_Model.pkl is intentionally committed (~27 MB).
+# The API cannot start without it, and Render builds from the repo.

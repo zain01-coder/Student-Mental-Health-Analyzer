@@ -1,0 +1,12 @@
+# Pinned deliberately. Mental_Health_Model.pkl was serialized with
+# scikit-learn 1.6.1; loading it under 1.7+ raises
+#   AttributeError: Can't get attribute '_RemainderColsList'
+# Do not bump scikit-learn without re-exporting the model.
+fastapi==0.141.1
+uvicorn==0.52.1
+pydantic==2.13.4
+joblib==1.5.3
+pandas==3.0.5
+scikit-learn==1.6.1
+numpy==2.5.1
+scipy==1.18.0
