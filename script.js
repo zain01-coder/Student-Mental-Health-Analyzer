@@ -2,7 +2,7 @@
   "use strict";
 
 
-  const API_BASE = "https://student-mental-health-analyzer-qsga.onrender.com";
+  const API_BASE = "https://student-mental-health-analyzer-7a71.onrender.com";
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
